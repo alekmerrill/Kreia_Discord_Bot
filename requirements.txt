@@ -1,0 +1,9 @@
+# Crawl4AI: https://docs.crawl4ai.com/
+# After install, follow https://docs.crawl4ai.com/core/installation/ (browser setup).
+crawl4ai>=0.8.0
+beautifulsoup4>=4.12.0
+openpyxl>=3.1.0
+discord.py>=2.4.0
+chromadb>=0.5.5
+python-dotenv>=1.0.1
+requests>=2.32.0
